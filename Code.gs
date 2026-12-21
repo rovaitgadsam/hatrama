@@ -1,10 +1,32 @@
-const SPREADSHEET_ID='1iEWDzOscED4As21pb4vy8cNIL5PxPTTO';const ROSTER_TAB_INDEX=0;const ASSIGNMENTS_TAB_NAME='שיבוצי התרמה';
+const SPREADSHEET_ID='1iEWDzOscED4As21pb4vy8cNIL5PxPTTO';
+const SHEET_NAME='רחובות נהריה';
 function doGet(){return HtmlService.createHtmlOutputFromFile('Index').setTitle('שיבוץ תלמידים | חלוקת רחובות נהריה');}
-function getInitialData(){const ss=SpreadsheetApp.openById(SPREADSHEET_ID);return{groups:extractGroups(ss.getSheets()[ROSTER_TAB_INDEX]),assignments:readAssignments(getOrCreateAssignmentsSheet(ss)),updatedAt:new Date().toISOString()};}
-function extractGroups(sheet){const values=sheet.getDataRange().getDisplayValues();if(values.length<2)return[];const h=values[0].map(v=>String(v).trim());const c=findHeader(h,['כיתה','קבוצה','שם קבוצה','קבוצת תלמידים']),f=findHeader(h,['שם פרטי','שם התלמיד','שם']),l=findHeader(h,['שם משפחה','משפחה']),full=findHeader(h,['שם מלא','תלמיד','שם תלמיד']),lead=findHeader(h,['אחראי','ראש קבוצה','רכז קבוצה']);if(c<0)return values.slice(1).filter(r=>r.some(String)).map((r,i)=>({id:String(i),name:r[0]||'קבוצה '+(i+1),students:r.join(' | '),count:1,leader:''}));const m={};values.slice(1).forEach(r=>{const n=String(r[c]||'').trim();if(!n)return;if(!m[n])m[n]={id:n,name:n,students:[],leader:'',count:0};let p=full>=0?String(r[full]||'').trim():[f>=0?r[f]:'',l>=0?r[l]:''].filter(Boolean).join(' ').trim();if(!p)p=r.filter((v,i)=>i!==c&&v).join(' ');if(p){m[n].students.push(p);m[n].count++;}if(lead>=0&&r[lead])m[n].leader=r[lead];});return Object.values(m).map(g=>({...g,students:g.students.join('\n')}));}
-function findHeader(h,n){for(let i=0;i<h.length;i++)if(n.some(x=>h[i].includes(x)))return i;return-1;}
-function getOrCreateAssignmentsSheet(ss){let s=ss.getSheetByName(ASSIGNMENTS_TAB_NAME);if(!s){s=ss.insertSheet(ASSIGNMENTS_TAB_NAME);s.appendRow(['אזור ID','שכונה','רחובות','בתי אב','שם קבוצה','אחראי','תלמידים','עודכן בתאריך']);s.setFrozenRows(1);}return s;}
-function readAssignments(s){const v=s.getDataRange().getDisplayValues(),o={};for(let i=1;i<v.length;i++)if(v[i][0])o[String(v[i][0])]={name:v[i][4]||'',leader:v[i][5]||'',students:v[i][6]||''};return o;}
-function saveAssignment(id,a,z){const s=getOrCreateAssignmentsSheet(SpreadsheetApp.openById(SPREADSHEET_ID)),v=s.getDataRange().getValues();let n=-1;for(let i=1;i<v.length;i++)if(String(v[i][0])===String(id)){n=i+1;break;}const row=[id,z.neighborhood||'',z.streets||'',z.homes||'',a.name||'',a.leader||'',a.students||'',new Date()];if(n>0)s.getRange(n,1,1,row.length).setValues([row]);else s.appendRow(row);return{success:true};}
-function removeAssignment(id){const s=getOrCreateAssignmentsSheet(SpreadsheetApp.openById(SPREADSHEET_ID)),v=s.getDataRange().getDisplayValues();for(let i=v.length-1;i>=1;i--)if(String(v[i][0])===String(id))s.deleteRow(i+1);return{success:true};}
-function clearAssignments(){const s=getOrCreateAssignmentsSheet(SpreadsheetApp.openById(SPREADSHEET_ID));if(s.getLastRow()>1)s.deleteRows(2,s.getLastRow()-1);return{success:true};}
+function getInitialData(){
+ const ss=SpreadsheetApp.openById(SPREADSHEET_ID);
+ const sheet=ss.getSheetByName(SHEET_NAME)||ss.getSheets()[0];
+ const values=sheet.getDataRange().getDisplayValues();
+ const rows=[];
+ for(let i=1;i<values.length;i++){
+  const r=values[i]; if(!r.some(v=>String(v).trim())) continue;
+  rows.push({id:i+1,row:i+1,page:r[0]||'',city:r[1]||'',neighborhood:r[2]||'',streets:r[3]||'',homes:Number(String(r[4]||'').replace(/[^0-9.]/g,''))||0,students:r[5]||''});
+ }
+ const assignments={};
+ rows.forEach(r=>{if(String(r.students).trim())assignments[r.id]={name:'שיבוץ',leader:'',students:r.students};});
+ return {rows,assignments,groups:[],updatedAt:new Date().toISOString()};
+}
+function saveAssignment(id,a,z){
+ const ss=SpreadsheetApp.openById(SPREADSHEET_ID);
+ const sheet=ss.getSheetByName(SHEET_NAME)||ss.getSheets()[0];
+ const row=Number(id);
+ if(row<2||row>sheet.getLastRow())throw new Error('שורה לא תקינה');
+ sheet.getRange(row,6).setValue(a.students||'');
+ return {success:true};
+}
+function removeAssignment(id){
+ const ss=SpreadsheetApp.openById(SPREADSHEET_ID),sheet=ss.getSheetByName(SHEET_NAME)||ss.getSheets()[0];
+ sheet.getRange(Number(id),6).clearContent();return {success:true};
+}
+function clearAssignments(){
+ const ss=SpreadsheetApp.openById(SPREADSHEET_ID),sheet=ss.getSheetByName(SHEET_NAME)||ss.getSheets()[0];
+ if(sheet.getLastRow()>1)sheet.getRange(2,6,sheet.getLastRow()-1,1).clearContent();return {success:true};
+}
