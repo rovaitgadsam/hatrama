@@ -1,0 +1,50 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidZone(data) {
+      return data.keys().hasAll(['id', 'code', 'neighborhood', 'streetsText', 'households', 'status', 'version'])
+        && data.status in ['available', 'assigned']
+        && data.households is int
+        && data.households >= 0
+        && data.version is int
+        && data.version >= 1;
+    }
+
+    function isValidGroup(data) {
+      return data.keys().hasAll(['id', 'name', 'leaderName', 'students', 'studentCount'])
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 120
+        && data.leaderName is string && data.leaderName.size() > 0 && data.leaderName.size() <= 120
+        && data.students is list
+        && data.studentCount is int && data.studentCount >= 0;
+    }
+
+    // אזורי פעילות — קריאה וכתיבה רק למשתמשים מאומתים
+    match /zones/{zoneId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && isValidZone(request.resource.data);
+      allow update: if isSignedIn()
+        && isValidZone(request.resource.data)
+        && request.resource.data.version == resource.data.version + 1;
+      allow delete: if isSignedIn();
+    }
+
+    // קבוצות תלמידים — מכיל שמות תלמידים, מוגן למשתמשים מאומתים בלבד
+    match /groups/{groupId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && isValidGroup(request.resource.data);
+      allow update: if isSignedIn() && isValidGroup(request.resource.data);
+      allow delete: if isSignedIn();
+    }
+
+    // יומן שינויים (היסטוריה)
+    match /audit_logs/{logId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn();
+      allow update, delete: if false;
+    }
+  }
+}

@@ -1,0 +1,4279 @@
+{
+  "meta": {
+    "sourceFile": "רחובות_נהריה.xlsx",
+    "totalZones": 280,
+    "totalHouseholds": 21603,
+    "totalNeighborhoods": 16,
+    "uniqueStreetNamesCount": 178,
+    "anomaliesCount": 13,
+    "anomalies": [
+      "שורה 9: עיר 'מתן' (לא נהריה) בשכונת 'נוף השרון (לא ברור)' - נוף השרון 29-47, 40-32",
+      "שורה 9: הערת סריקה/נתון חלקי - שכונה 'נוף השרון (לא ברור)', רחובות 'נוף השרון 29-47, 40-32'",
+      "שורה 52: הערת סריקה/נתון חלקי - שכונה 'גבעת טרומפלדור', רחובות '24-38, 45-47, 33-31 (שם רחוב לא מופיע)'",
+      "שורה 52: לא זוהה שם רחוב ברור מתוך '24-38, 45-47, 33-31 (שם רחוב לא מופיע)'",
+      "שורה 123: לא זוהה שם רחוב ברור מתוך '33, 54-58, 62 (הזמיר)'",
+      "שורה 254: הערת סריקה/נתון חלקי - שכונה 'עיר צפון', רחובות 'סילבר 2; ויצמן 2; 4-8 (חלק קטוע בסריקה)'",
+      "שורה 255: הערת סריקה/נתון חלקי - שכונה 'עיר צפון', רחובות 'הרצל (חלק קטוע בסריקה)'",
+      "שורה 266: הערת סריקה/נתון חלקי - שכונה 'עיר צפון', רחובות '(שורה לא ברורה בעמוד 19)'",
+      "שורה 266: לא זוהה שם רחוב ברור מתוך '(שורה לא ברורה בעמוד 19)'",
+      "שורה 267: הערת סריקה/נתון חלקי - שכונה 'עיר צפון', רחובות '(שורה לא ברורה בעמוד 19)'",
+      "שורה 267: לא זוהה שם רחוב ברור מתוך '(שורה לא ברורה בעמוד 19)'",
+      "שורה 274: לא זוהה שם רחוב ברור מתוך '48-46, 51-33, 30'",
+      "שורה 277: לא זוהה שם רחוב ברור מתוך '8-6, 11-13, 14-12, 15-17'"
+    ]
+  },
+  "neighborhoods": [
+    {
+      "name": "קרית יוספטל",
+      "zonesCount": 7,
+      "totalHouseholds": 517
+    },
+    {
+      "name": "קרית עשור",
+      "zonesCount": 5,
+      "totalHouseholds": 384
+    },
+    {
+      "name": "רסקו חקלאית",
+      "zonesCount": 7,
+      "totalHouseholds": 204
+    },
+    {
+      "name": "נוף השרון (לא ברור)",
+      "zonesCount": 1,
+      "totalHouseholds": 22
+    },
+    {
+      "name": "אזור תעשייה צפון ע\"ש הנרי אהרנברג",
+      "zonesCount": 2,
+      "totalHouseholds": 70
+    },
+    {
+      "name": "גבעת אוסישקין",
+      "zonesCount": 15,
+      "totalHouseholds": 1044
+    },
+    {
+      "name": "גבעת טרומפלדור",
+      "zonesCount": 14,
+      "totalHouseholds": 1125
+    },
+    {
+      "name": "גבעת כצנלסון",
+      "zonesCount": 28,
+      "totalHouseholds": 2376
+    },
+    {
+      "name": "נווה אלון",
+      "zonesCount": 26,
+      "totalHouseholds": 1985
+    },
+    {
+      "name": "נווה יצחק רבין",
+      "zonesCount": 32,
+      "totalHouseholds": 2476
+    },
+    {
+      "name": "נווה מנחם בגין",
+      "zonesCount": 18,
+      "totalHouseholds": 828
+    },
+    {
+      "name": "עיר דרום",
+      "zonesCount": 46,
+      "totalHouseholds": 3861
+    },
+    {
+      "name": "קרית בן גוריון",
+      "zonesCount": 8,
+      "totalHouseholds": 664
+    },
+    {
+      "name": "עין שרה",
+      "zonesCount": 19,
+      "totalHouseholds": 1500
+    },
+    {
+      "name": "עיר צפון",
+      "zonesCount": 46,
+      "totalHouseholds": 3982
+    },
+    {
+      "name": "שמעון פרס",
+      "zonesCount": 6,
+      "totalHouseholds": 565
+    }
+  ],
+  "zones": [
+    {
+      "id": "zone-001",
+      "code": "001",
+      "sourceRow": 2,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "דרך יחיעם 7-9; הגל 6, 7-5",
+      "streetNames": [
+        "דרך יחיעם",
+        "הגל"
+      ],
+      "households": 76
+    },
+    {
+      "id": "zone-002",
+      "code": "002",
+      "sourceRow": 3,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "השרון 15-9",
+      "streetNames": [
+        "השרון"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-003",
+      "code": "003",
+      "sourceRow": 4,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "עמק יזרעאל 18-22",
+      "streetNames": [
+        "עמק יזרעאל"
+      ],
+      "households": 16
+    },
+    {
+      "id": "zone-004",
+      "code": "004",
+      "sourceRow": 5,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "השרון 1-7, 2",
+      "streetNames": [
+        "השרון"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-005",
+      "code": "005",
+      "sourceRow": 6,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית עשור",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "חנה סנש 107, 12-14",
+      "streetNames": [
+        "חנה סנש"
+      ],
+      "households": 83
+    },
+    {
+      "id": "zone-006",
+      "code": "006",
+      "sourceRow": 7,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית עשור",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "וייסבורג 5, 4-2; חנה סנש 1; נחלת אשר 3-7, 8",
+      "streetNames": [
+        "וייסבורג",
+        "חנה סנש",
+        "נחלת אשר"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-007",
+      "code": "007",
+      "sourceRow": 8,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "אהוד מנור 1-15; נעמי שמר 16-2, 1-13; סמי מיכאל 14-6, 9-13",
+      "streetNames": [
+        "אהוד מנור",
+        "נעמי שמר",
+        "סמי מיכאל"
+      ],
+      "households": 62
+    },
+    {
+      "id": "zone-008",
+      "code": "008",
+      "sourceRow": 9,
+      "page": 1,
+      "city": "מתן",
+      "neighborhood": "נוף השרון (לא ברור)",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "נוף השרון 29-47, 40-32",
+      "streetNames": [
+        "נוף השרון"
+      ],
+      "households": 22
+    },
+    {
+      "id": "zone-009",
+      "code": "009",
+      "sourceRow": 10,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "הגלעד 4; השרון 19-17",
+      "streetNames": [
+        "הגלעד",
+        "השרון"
+      ],
+      "households": 76
+    },
+    {
+      "id": "zone-010",
+      "code": "010",
+      "sourceRow": 11,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "השרון 4-8; עמק יזרעאל 14, 9-11",
+      "streetNames": [
+        "השרון",
+        "עמק יזרעאל"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-011",
+      "code": "011",
+      "sourceRow": 12,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית יוספטל",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "עמק יזרעאל 12-8, 3-7, 6, 1, 4-2; הנגב 2",
+      "streetNames": [
+        "עמק יזרעאל",
+        "הנגב"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-012",
+      "code": "012",
+      "sourceRow": 13,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית עשור",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "אביר יעקב 1; דרך יחיעם 17; שביל זיסו 1-5, 2; חנה סנש 2, 3-5, 4-6",
+      "streetNames": [
+        "אביר יעקב",
+        "דרך יחיעם",
+        "שביל זיסו",
+        "חנה סנש"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-013",
+      "code": "013",
+      "sourceRow": 14,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית עשור",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "וייסבורג 9-7, 8-6, 3",
+      "streetNames": [
+        "וייסבורג"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-014",
+      "code": "014",
+      "sourceRow": 15,
+      "page": 1,
+      "city": "נהריה",
+      "neighborhood": "קרית עשור",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "הגלעד 3-1; שדרות הנשיא בן צבי 17-9",
+      "streetNames": [
+        "הגלעד",
+        "שדרות הנשיא בן צבי"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-015",
+      "code": "015",
+      "sourceRow": 16,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "יצחק שדה 48-50; קרן קיימת לישראל 29-21, 24-28, 31",
+      "streetNames": [
+        "יצחק שדה",
+        "קרן קיימת לישראל"
+      ],
+      "households": 12
+    },
+    {
+      "id": "zone-016",
+      "code": "016",
+      "sourceRow": 17,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "יצחק שדה 25-23, 18-34; הגאולה 2; קרן קיימת לישראל 17-1",
+      "streetNames": [
+        "יצחק שדה",
+        "הגאולה",
+        "קרן קיימת לישראל"
+      ],
+      "households": 31
+    },
+    {
+      "id": "zone-017",
+      "code": "017",
+      "sourceRow": 18,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "מסריק 3-1, 2-12",
+      "streetNames": [
+        "מסריק"
+      ],
+      "households": 14
+    },
+    {
+      "id": "zone-018",
+      "code": "018",
+      "sourceRow": 19,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "אזור תעשייה צפון ע\"ש הנרי אהרנברג",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "בוסתן ספרדי 2-12",
+      "streetNames": [
+        "בוסתן ספרדי"
+      ],
+      "households": 12
+    },
+    {
+      "id": "zone-019",
+      "code": "019",
+      "sourceRow": 20,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "יפה נוף 12-14, 11-3; החרמון 6-12, 4-2, 1-27, 28",
+      "streetNames": [
+        "יפה נוף",
+        "החרמון"
+      ],
+      "households": 57
+    },
+    {
+      "id": "zone-020",
+      "code": "020",
+      "sourceRow": 21,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "יפה נוף 33; החרמון 34-38, 39-29, 30; ירושלים 27-15, 18-30; אפרים שריר 28-30",
+      "streetNames": [
+        "יפה נוף",
+        "החרמון",
+        "ירושלים",
+        "אפרים שריר"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-021",
+      "code": "021",
+      "sourceRow": 22,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "יפה נוף 41-43, 48-56, 47-45; שפרינצק 12, 31-27",
+      "streetNames": [
+        "יפה נוף",
+        "שפרינצק"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-022",
+      "code": "022",
+      "sourceRow": 23,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "עוזי חיטמן 2-4, 1; אלי עמיר 11-7, 3, 4-12; עוזי חיטמן 21-11; יצחק שדה 45-39, 40-46",
+      "streetNames": [
+        "עוזי חיטמן",
+        "אלי עמיר",
+        "יצחק שדה"
+      ],
+      "households": 44
+    },
+    {
+      "id": "zone-023",
+      "code": "023",
+      "sourceRow": 24,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "דוד בן גאון 14-21-11; קרן קיימת לישראל 22-20; הגאולה 1-9; יצחק שדה 33-27",
+      "streetNames": [
+        "דוד בן גאון",
+        "קרן קיימת לישראל",
+        "הגאולה",
+        "יצחק שדה"
+      ],
+      "households": 29
+    },
+    {
+      "id": "zone-024",
+      "code": "024",
+      "sourceRow": 25,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "רסקו חקלאית",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "קרן קיימת לישראל 2-4; יצחק שדה 17-13, 9-13, 10-16, 21-1",
+      "streetNames": [
+        "קרן קיימת לישראל",
+        "יצחק שדה"
+      ],
+      "households": 12
+    },
+    {
+      "id": "zone-025",
+      "code": "025",
+      "sourceRow": 26,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "אזור תעשייה צפון ע\"ש הנרי אהרנברג",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "ארז ביטון 1-11, 14-2; סמי מיכאל 1-7, 4-2; בוסתן ספרדי 7-3; עוזי חיטמן 6-8, 12-14, 7-3",
+      "streetNames": [
+        "ארז ביטון",
+        "סמי מיכאל",
+        "בוסתן ספרדי",
+        "עוזי חיטמן"
+      ],
+      "households": 58
+    },
+    {
+      "id": "zone-026",
+      "code": "026",
+      "sourceRow": 27,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "איסי לה מולינו 1; המלך שאול 1-11, 14-2; המלך דוד 2-12, 11-1; יפה נוף 1, 4-10",
+      "streetNames": [
+        "איסי לה מולינו",
+        "המלך שאול",
+        "המלך דוד",
+        "יפה נוף"
+      ],
+      "households": 60
+    },
+    {
+      "id": "zone-027",
+      "code": "027",
+      "sourceRow": 28,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "החרמון 26-14; יפה נוף 13-19, 22-16, 21-31, 24-32, 37-35",
+      "streetNames": [
+        "החרמון",
+        "יפה נוף"
+      ],
+      "households": 55
+    },
+    {
+      "id": "zone-028",
+      "code": "028",
+      "sourceRow": 29,
+      "page": 2,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "אפרים שריר 32-34, 21-19, 23-25; החרמון 43-45; יפה נוף 38-42, 39, 44-46",
+      "streetNames": [
+        "אפרים שריר",
+        "החרמון",
+        "יפה נוף"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-029",
+      "code": "029",
+      "sourceRow": 30,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "נחמיה 20; עזרא 14-2, 9-21; נחמיה 14-2, 1-5",
+      "streetNames": [
+        "נחמיה",
+        "עזרא"
+      ],
+      "households": 63
+    },
+    {
+      "id": "zone-030",
+      "code": "030",
+      "sourceRow": 31,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "המלך שאול 39-31, 36-58",
+      "streetNames": [
+        "המלך שאול"
+      ],
+      "households": 35
+    },
+    {
+      "id": "zone-031",
+      "code": "031",
+      "sourceRow": 32,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "המלך שאול 17-19; המלך דוד 20, 16-14, 18-20, 13-27, 22",
+      "streetNames": [
+        "המלך שאול",
+        "המלך דוד"
+      ],
+      "households": 30
+    },
+    {
+      "id": "zone-032",
+      "code": "032",
+      "sourceRow": 33,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "אפרים שריר 22-26",
+      "streetNames": [
+        "אפרים שריר"
+      ],
+      "households": 54
+    },
+    {
+      "id": "zone-033",
+      "code": "033",
+      "sourceRow": 34,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "דרך בר כוכבא 213; טרומפלדור 1, 45-39, 50-52, 2, 48-46, 37-27, 36-44; י\"ד ליל הגשרים 40, 34-32; טרומפלדור 34-30, 23-25, 21, 28",
+      "streetNames": [
+        "דרך בר כוכבא",
+        "טרומפלדור",
+        "י\"ד ליל הגשרים"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-034",
+      "code": "034",
+      "sourceRow": 35,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "טרומפלדור 1-3; שביל מצדה 1-7; טרומפלדור 5; החשמונאים 3-11",
+      "streetNames": [
+        "טרומפלדור",
+        "שביל מצדה",
+        "החשמונאים"
+      ],
+      "households": 56
+    },
+    {
+      "id": "zone-035",
+      "code": "035",
+      "sourceRow": 36,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "החלוץ 61, 55-49",
+      "streetNames": [
+        "החלוץ"
+      ],
+      "households": 85
+    },
+    {
+      "id": "zone-036",
+      "code": "036",
+      "sourceRow": 37,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "שפרינצק 25-23; עזרא 20-16, 23-27; נחמיה 23-19, 22-24, 17-11, 16-18",
+      "streetNames": [
+        "שפרינצק",
+        "עזרא",
+        "נחמיה"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-037",
+      "code": "037",
+      "sourceRow": 38,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "נחמיה 7; עזרא 7-1; המלך שלמה 30-10, 7-27, 49-51, 47-41; המלך שאול 1",
+      "streetNames": [
+        "נחמיה",
+        "עזרא",
+        "המלך שלמה",
+        "המלך שאול"
+      ],
+      "households": 72
+    },
+    {
+      "id": "zone-038",
+      "code": "038",
+      "sourceRow": 39,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "המלך שלמה 8-2, 1-5; המלך שאול 29-21, 22-34; יהונתן 4-2, 5-1; המלך שאול 16, 13-15, 20-16",
+      "streetNames": [
+        "המלך שלמה",
+        "המלך שאול",
+        "יהונתן"
+      ],
+      "households": 81
+    },
+    {
+      "id": "zone-039",
+      "code": "039",
+      "sourceRow": 40,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "ירושלים 16-21-9, 13; אפרים שריר 16-12, 18-20",
+      "streetNames": [
+        "ירושלים",
+        "אפרים שריר"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-040",
+      "code": "040",
+      "sourceRow": 41,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת אוסישקין",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "אפרים שריר 10-2",
+      "streetNames": [
+        "אפרים שריר"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-041",
+      "code": "041",
+      "sourceRow": 42,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "טרומפלדור 26-22, 17-19; י\"ד ליל הגשרים 24-26, 20; טרומפלדור 18, 15-11, 16; י\"ד ליל הגשרים 1; טרומפלדור 9-7; שביל גוש עציון 1, 2-4; החשמונאים 14-2",
+      "streetNames": [
+        "טרומפלדור",
+        "י\"ד ליל הגשרים",
+        "שביל גוש עציון",
+        "החשמונאים"
+      ],
+      "households": 59
+    },
+    {
+      "id": "zone-042",
+      "code": "042",
+      "sourceRow": 43,
+      "page": 3,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "החלוץ 67-63, 64-68, 62-58, 57-59",
+      "streetNames": [
+        "החלוץ"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-043",
+      "code": "043",
+      "sourceRow": 44,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "החלוץ 47-45; יהודה המכבי 39-35, 32-30, 33",
+      "streetNames": [
+        "החלוץ",
+        "יהודה המכבי"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-044",
+      "code": "044",
+      "sourceRow": 45,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "יהודה המכבי 31-29, 28-24, 25-27, 23-21, 22-20, 17-19, 15",
+      "streetNames": [
+        "יהודה המכבי"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-045",
+      "code": "045",
+      "sourceRow": 46,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "יהודה המכבי 13-11, 18, 14, 9-7, 16, 12-6, 3-5, 4",
+      "streetNames": [
+        "יהודה המכבי"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-046",
+      "code": "046",
+      "sourceRow": 47,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "יהודה המכבי 2, 1; החלוץ 30-32; זמנהוף 1; החלוץ 31, 34-38, 35, 40",
+      "streetNames": [
+        "יהודה המכבי",
+        "החלוץ",
+        "זמנהוף"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-047",
+      "code": "047",
+      "sourceRow": 48,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "החלוץ 37-39, 42-48, 43-41",
+      "streetNames": [
+        "החלוץ"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-048",
+      "code": "048",
+      "sourceRow": 49,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "זמנהוף 4, 3-5; 22-28, 20-18",
+      "streetNames": [
+        "זמנהוף"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-049",
+      "code": "049",
+      "sourceRow": 50,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "החלוץ 16-14, 19-13, 10-12, 11-3",
+      "streetNames": [
+        "החלוץ"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-050",
+      "code": "050",
+      "sourceRow": 51,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "החלוץ 1, 2-8; תל חי 4-10, 19-29, 22-16, 15-17, 14-1",
+      "streetNames": [
+        "החלוץ",
+        "תל חי"
+      ],
+      "households": 55
+    },
+    {
+      "id": "zone-051",
+      "code": "051",
+      "sourceRow": 52,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת טרומפלדור",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "24-38, 45-47, 33-31 (שם רחוב לא מופיע)",
+      "streetNames": [],
+      "households": 26
+    },
+    {
+      "id": "zone-052",
+      "code": "052",
+      "sourceRow": 53,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "אביר יעקב 2, 3-7, 4-24, 25-15, 11-9; נחלת אשר 2-6",
+      "streetNames": [
+        "אביר יעקב",
+        "נחלת אשר"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-053",
+      "code": "053",
+      "sourceRow": 54,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "נחלת אשר 11-29, 22-10, 1; דרך סטרומה 3-1, 5-11, 2, 13-17",
+      "streetNames": [
+        "נחלת אשר",
+        "דרך סטרומה"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-054",
+      "code": "054",
+      "sourceRow": 55,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "דרך סטרומה 19, 8-4; דרך יחיעם 14-4; דרך השיירה 1-15, 10-2; דרך יחיעם 40; מצובה 2-6",
+      "streetNames": [
+        "דרך סטרומה",
+        "דרך יחיעם",
+        "דרך השיירה",
+        "מצובה"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-055",
+      "code": "055",
+      "sourceRow": 56,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "מצובה 8-10; דרך השיירה 17-19, 14-16; הרב מיימון 6-24, 26-16, 17-19, 15-13",
+      "streetNames": [
+        "מצובה",
+        "דרך השיירה",
+        "הרב מיימון"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-056",
+      "code": "056",
+      "sourceRow": 57,
+      "page": 4,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "רמב\"ם 1-5, 4-14; שביל הלל 14-10, 4; רמב\"ם 2, 3-1; דרך סטרומה 26-24, 28, 37-35, 31-25",
+      "streetNames": [
+        "רמב\"ם",
+        "שביל הלל",
+        "דרך סטרומה"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-057",
+      "code": "057",
+      "sourceRow": 58,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "קיבוץ גלויות 43, 49-51, 45, 50-52",
+      "streetNames": [
+        "קיבוץ גלויות"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-058",
+      "code": "058",
+      "sourceRow": 59,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "קיבוץ גלויות 59, 58-64, 65-61; אנילביץ' 1",
+      "streetNames": [
+        "קיבוץ גלויות",
+        "אנילביץ'"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-059",
+      "code": "059",
+      "sourceRow": 60,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "קיבוץ גלויות 71-73, 76-74",
+      "streetNames": [
+        "קיבוץ גלויות"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-060",
+      "code": "060",
+      "sourceRow": 61,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "נחלת אשר 55, 60-64, 58",
+      "streetNames": [
+        "נחלת אשר"
+      ],
+      "households": 73
+    },
+    {
+      "id": "zone-061",
+      "code": "061",
+      "sourceRow": 62,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "נחלת אשר 43-37, 46-48",
+      "streetNames": [
+        "נחלת אשר"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-062",
+      "code": "062",
+      "sourceRow": 63,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "נחלת אשר 35, 31, 28, 32-34, 30, 44",
+      "streetNames": [
+        "נחלת אשר"
+      ],
+      "households": 72
+    },
+    {
+      "id": "zone-063",
+      "code": "063",
+      "sourceRow": 64,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "אמנון ליפקין שחק 2-8; רבי עקיבא 1-3, 10-6, 12-18, 7-5, 9-11",
+      "streetNames": [
+        "אמנון ליפקין שחק",
+        "רבי עקיבא"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-064",
+      "code": "064",
+      "sourceRow": 65,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "דרך סטרומה 23, 14-22; אביר יעקב 30-26, 27-29, 32-36, 33-31, 35-37, 38; קיבוץ גלויות 40-48",
+      "streetNames": [
+        "דרך סטרומה",
+        "אביר יעקב",
+        "קיבוץ גלויות"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-065",
+      "code": "065",
+      "sourceRow": 66,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "קיבוץ גלויות 53-55, 54-56, 57",
+      "streetNames": [
+        "קיבוץ גלויות"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-066",
+      "code": "066",
+      "sourceRow": 67,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "אנילביץ' 2-4, 3-5; קיבוץ גלויות 66-70, 67-69",
+      "streetNames": [
+        "אנילביץ'",
+        "קיבוץ גלויות"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-067",
+      "code": "067",
+      "sourceRow": 68,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "קיבוץ גלויות 2, 75, 78-82; נחלת אשר 59-57",
+      "streetNames": [
+        "קיבוץ גלויות",
+        "נחלת אשר"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-068",
+      "code": "068",
+      "sourceRow": 69,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "נחלת אשר 56, 53-45",
+      "streetNames": [
+        "נחלת אשר"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-069",
+      "code": "069",
+      "sourceRow": 70,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "נחלת אשר 50-54, 40-36, 33",
+      "streetNames": [
+        "נחלת אשר"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-070",
+      "code": "070",
+      "sourceRow": 71,
+      "page": 5,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 19,
+      "streetsText": "נחלת אשר 42; קיבוץ גלויות 47",
+      "streetNames": [
+        "נחלת אשר",
+        "קיבוץ גלויות"
+      ],
+      "households": 48
+    },
+    {
+      "id": "zone-071",
+      "code": "071",
+      "sourceRow": 72,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 20,
+      "streetsText": "דרך יחיעם 2; שדרות הנשיא בן צבי 19",
+      "streetNames": [
+        "דרך יחיעם",
+        "שדרות הנשיא בן צבי"
+      ],
+      "households": 31
+    },
+    {
+      "id": "zone-072",
+      "code": "072",
+      "sourceRow": 73,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 21,
+      "streetsText": "שלום הגליל 7-5; יחידת 101 14, 5",
+      "streetNames": [
+        "שלום הגליל",
+        "יחידת"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-073",
+      "code": "073",
+      "sourceRow": 74,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 22,
+      "streetsText": "הצנחנים 6-8, 14",
+      "streetNames": [
+        "הצנחנים"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-074",
+      "code": "074",
+      "sourceRow": 75,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 23,
+      "streetsText": "הצנחנים 20-22",
+      "streetNames": [
+        "הצנחנים"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-075",
+      "code": "075",
+      "sourceRow": 76,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "אלי כהן 1-7, 6",
+      "streetNames": [
+        "אלי כהן"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-076",
+      "code": "076",
+      "sourceRow": 77,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "וולפסון 3-75, 80; מסריק 33-31, 32; התמר 2-4",
+      "streetNames": [
+        "וולפסון",
+        "מסריק",
+        "התמר"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-077",
+      "code": "077",
+      "sourceRow": 78,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "ההגנה 6, 9-7, 4, 5-1",
+      "streetNames": [
+        "ההגנה"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-078",
+      "code": "078",
+      "sourceRow": 79,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 24,
+      "streetsText": "רבי עקיבא 22-20, 24, 13; שביל הכרם 2-10, 9-1; הזיתים 9-5, 3, 1; שביל הלל 24-18",
+      "streetNames": [
+        "רבי עקיבא",
+        "שביל הכרם",
+        "הזיתים",
+        "שביל הלל"
+      ],
+      "households": 86
+    },
+    {
+      "id": "zone-079",
+      "code": "079",
+      "sourceRow": 80,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 25,
+      "streetsText": "דרך יחיעם 3-5; דרך סטרומה 10-12, 21",
+      "streetNames": [
+        "דרך יחיעם",
+        "דרך סטרומה"
+      ],
+      "households": 30
+    },
+    {
+      "id": "zone-080",
+      "code": "080",
+      "sourceRow": 81,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 26,
+      "streetsText": "יחידת 101 7, 16; הצנחנים 5",
+      "streetNames": [
+        "יחידת",
+        "הצנחנים"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-081",
+      "code": "081",
+      "sourceRow": 82,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 27,
+      "streetsText": "מלחמת יום הכיפורים 8; הצנחנים 18",
+      "streetNames": [
+        "מלחמת יום הכיפורים",
+        "הצנחנים"
+      ],
+      "households": 64
+    },
+    {
+      "id": "zone-082",
+      "code": "082",
+      "sourceRow": 83,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "גבעת כצנלסון",
+      "neighborhoodZoneNumber": 28,
+      "streetsText": "שלום הגליל 6-2",
+      "streetNames": [
+        "שלום הגליל"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-083",
+      "code": "083",
+      "sourceRow": 84,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "אלי כהן 4-2; וולפסון 78-72",
+      "streetNames": [
+        "אלי כהן",
+        "וולפסון"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-084",
+      "code": "084",
+      "sourceRow": 85,
+      "page": 6,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "התמר 6, 7-1; מסריק 35, 39, 34; ההגנה 10, 17-11, 8",
+      "streetNames": [
+        "התמר",
+        "מסריק",
+        "ההגנה"
+      ],
+      "households": 84
+    },
+    {
+      "id": "zone-085",
+      "code": "085",
+      "sourceRow": 86,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "חניתה 2, 3-5, 4-14",
+      "streetNames": [
+        "חניתה"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-086",
+      "code": "086",
+      "sourceRow": 87,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "חניתה 16, 15-9; יבנה 21-25, 14-12; שביל האשל 1, 2; יה 88-2, 13-19; השומר 7-3",
+      "streetNames": [
+        "חניתה",
+        "יבנה",
+        "שביל האשל",
+        "יה",
+        "השומר"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-087",
+      "code": "087",
+      "sourceRow": 88,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "השומר 4-2, 6-8; ארלוזורוב 89, 12-6, 14, 19-11; גורדון 1; ארלוזורוב 9, 4-2, 7-5, 1",
+      "streetNames": [
+        "השומר",
+        "ארלוזורוב",
+        "גורדון"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-088",
+      "code": "088",
+      "sourceRow": 89,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "העלייה 53; המעפילים 54; העלייה 57, 61; גורדון 5-3, 2-8, 11-7, 13-17, 10; ז'בוטינסקי 69-67, 68-70; העלייה 52-54, 55; הגדוד העברי 13-17, 18-16; ארלוזורוב 23-25",
+      "streetNames": [
+        "העלייה",
+        "המעפילים",
+        "גורדון",
+        "ז'בוטינסקי",
+        "הגדוד העברי",
+        "ארלוזורוב"
+      ],
+      "households": 38
+    },
+    {
+      "id": "zone-089",
+      "code": "089",
+      "sourceRow": 90,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "הפלמ\"ח 20-22, 15; החי\"ל 1-3, 4-2; ארלוזורוב 27; עין התכלת 5-1, 2-6; הפלמ\"ח 18-10, 7-13; הגדוד העברי 14-10, 11, 8, 7; יבנה 1-3; הגדוד העברי 5-1, 2-4",
+      "streetNames": [
+        "הפלמ\"ח",
+        "החי\"ל",
+        "ארלוזורוב",
+        "עין התכלת",
+        "הגדוד העברי",
+        "יבנה"
+      ],
+      "households": 51
+    },
+    {
+      "id": "zone-090",
+      "code": "090",
+      "sourceRow": 91,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "הגדוד העברי 6; הפלמ\"ח 5-1, 2-8; הפרג 3-1; הגפן 3-5; הפרג 2; הסביון 1, 2; ביאליק 3-5, 6-4",
+      "streetNames": [
+        "הגדוד העברי",
+        "הפלמ\"ח",
+        "הפרג",
+        "הגפן",
+        "הסביון",
+        "ביאליק"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-091",
+      "code": "091",
+      "sourceRow": 92,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "הציפורן 6-8, 4-2; ההגנה 28, 24-22",
+      "streetNames": [
+        "הציפורן",
+        "ההגנה"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-092",
+      "code": "092",
+      "sourceRow": 93,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "ההגנה 20; הנורית 1-3; הרקפת 1-7, 10-2; ההגנה 27-23, 18-14, 21-19, 12; יבנה 5-11; ימבור 6; ההגנה 2",
+      "streetNames": [
+        "ההגנה",
+        "הנורית",
+        "הרקפת",
+        "יבנה",
+        "ימבור"
+      ],
+      "households": 82
+    },
+    {
+      "id": "zone-093",
+      "code": "093",
+      "sourceRow": 94,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "מסריק 29-25, 24, 28; שביל האורן 2-6, 5-1",
+      "streetNames": [
+        "מסריק",
+        "שביל האורן"
+      ],
+      "households": 41
+    },
+    {
+      "id": "zone-094",
+      "code": "094",
+      "sourceRow": 95,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "הגפן 1; ביאליק 2; ההגנה 32-30, 29, 26, 34-40",
+      "streetNames": [
+        "הגפן",
+        "ביאליק",
+        "ההגנה"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-095",
+      "code": "095",
+      "sourceRow": 96,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "ההגנה 33-31; הדליה 2-6, 3-1; שביל הנרקיס 3-1, 7, 6-2; ההגנה 35; שביל הארז 1-7, 4; החמנית 2, 1-7, 6",
+      "streetNames": [
+        "ההגנה",
+        "הדליה",
+        "שביל הנרקיס",
+        "שביל הארז",
+        "החמנית"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-096",
+      "code": "096",
+      "sourceRow": 97,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "החמנית 4; התאנה 6-8, 3-1, 4-2; ביאליק 10-12, 9; ארלוזורוב 45-43, 32; הברוש 2-4, 3-1; ארלוזורוב 41-39, 28-30; ההדס 2-4, 3; האתרוג 4-2, 1-3",
+      "streetNames": [
+        "החמנית",
+        "התאנה",
+        "ביאליק",
+        "ארלוזורוב",
+        "הברוש",
+        "ההדס",
+        "האתרוג"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-097",
+      "code": "097",
+      "sourceRow": 98,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "התאנה 5, 10-14; העלייה 64, 60-58; הכלנית 13, 9-7; ארלוזורוב 26, 37; הרימון 2-4, 29-31, 20-24, 35-33; התאנה 9-7",
+      "streetNames": [
+        "התאנה",
+        "העלייה",
+        "הכלנית",
+        "ארלוזורוב",
+        "הרימון"
+      ],
+      "households": 52
+    },
+    {
+      "id": "zone-098",
+      "code": "098",
+      "sourceRow": 99,
+      "page": 7,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 19,
+      "streetsText": "החמנית 13-9, 8-10; העלייה 78; שביל הורד 3-1, 2-4; השושנה 1-5; שביל החבצלת 7-1, 2-6; חבצלת 5-7, 6; ההדר 4",
+      "streetNames": [
+        "החמנית",
+        "העלייה",
+        "שביל הורד",
+        "השושנה",
+        "שביל החבצלת",
+        "חבצלת",
+        "ההדר"
+      ],
+      "households": 75
+    },
+    {
+      "id": "zone-099",
+      "code": "099",
+      "sourceRow": 100,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 20,
+      "streetsText": "הערבה 2-4; ההגנה 42-48, 49; דוד בן גאון 33",
+      "streetNames": [
+        "הערבה",
+        "ההגנה",
+        "דוד בן גאון"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-100",
+      "code": "100",
+      "sourceRow": 101,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 21,
+      "streetsText": "בורוכוב 3; דוד בן גאון 25-21, 26-32",
+      "streetNames": [
+        "בורוכוב",
+        "דוד בן גאון"
+      ],
+      "households": 23
+    },
+    {
+      "id": "zone-101",
+      "code": "101",
+      "sourceRow": 102,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 22,
+      "streetsText": "העלייה 75-73; ארלוזורוב 34-36",
+      "streetNames": [
+        "העלייה",
+        "ארלוזורוב"
+      ],
+      "households": 72
+    },
+    {
+      "id": "zone-102",
+      "code": "102",
+      "sourceRow": 103,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "הזמיר 1, 4-2, 6",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 79
+    },
+    {
+      "id": "zone-103",
+      "code": "103",
+      "sourceRow": 104,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "הזמיר 12-14, 7",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-104",
+      "code": "104",
+      "sourceRow": 105,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "נשר 11-7",
+      "streetNames": [
+        "נשר"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-105",
+      "code": "105",
+      "sourceRow": 106,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "הזמיר 13, 18-16",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 86
+    },
+    {
+      "id": "zone-106",
+      "code": "106",
+      "sourceRow": 107,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 23,
+      "streetsText": "ההדר 2, 1-5; חבצלת 4-2, 1-3; ארלוזורוב 47, 38-40, 49-53, 46-44; ההגנה 41-37, 43-45; שביל ההרדוף 1, 4, 3; ההגנה 47; הערבה 1",
+      "streetNames": [
+        "ההדר",
+        "חבצלת",
+        "ארלוזורוב",
+        "ההגנה",
+        "שביל ההרדוף",
+        "הערבה"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-107",
+      "code": "107",
+      "sourceRow": 108,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 24,
+      "streetsText": "דוד בן גאון 31; בורוכוב 11-5",
+      "streetNames": [
+        "דוד בן גאון",
+        "בורוכוב"
+      ],
+      "households": 84
+    },
+    {
+      "id": "zone-108",
+      "code": "108",
+      "sourceRow": 109,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 25,
+      "streetsText": "עוזי חיטמן 24-20; אלי עמיר 2, 1; עוזי חיטמן 9",
+      "streetNames": [
+        "עוזי חיטמן",
+        "אלי עמיר"
+      ],
+      "households": 12
+    },
+    {
+      "id": "zone-109",
+      "code": "109",
+      "sourceRow": 110,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה אלון",
+      "neighborhoodZoneNumber": 26,
+      "streetsText": "ארלוזורוב 21; העלייה 65",
+      "streetNames": [
+        "ארלוזורוב",
+        "העלייה"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-110",
+      "code": "110",
+      "sourceRow": 111,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "הזמיר 8-10",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-111",
+      "code": "111",
+      "sourceRow": 112,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "הזמיר 5; נשר 13, 12",
+      "streetNames": [
+        "הזמיר",
+        "נשר"
+      ],
+      "households": 79
+    },
+    {
+      "id": "zone-112",
+      "code": "112",
+      "sourceRow": 113,
+      "page": 8,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "נשר 5; הזמיר 9-11",
+      "streetNames": [
+        "נשר",
+        "הזמיר"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-113",
+      "code": "113",
+      "sourceRow": 114,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "הזמיר 20-22, 15",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 84
+    },
+    {
+      "id": "zone-114",
+      "code": "114",
+      "sourceRow": 115,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "הזמיר 17-19, 26-24",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 65
+    },
+    {
+      "id": "zone-115",
+      "code": "115",
+      "sourceRow": 116,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "הזמיר 28-30",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 81
+    },
+    {
+      "id": "zone-116",
+      "code": "116",
+      "sourceRow": 117,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "הזמיר 21, 32",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-117",
+      "code": "117",
+      "sourceRow": 118,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "הזמיר 42-46",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 82
+    },
+    {
+      "id": "zone-118",
+      "code": "118",
+      "sourceRow": 119,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "הזמיר 27-25, 52, 31",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-119",
+      "code": "119",
+      "sourceRow": 120,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "הזמיר 23",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 24
+    },
+    {
+      "id": "zone-120",
+      "code": "120",
+      "sourceRow": 121,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "הזמיר 34-40",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 74
+    },
+    {
+      "id": "zone-121",
+      "code": "121",
+      "sourceRow": 122,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "הזמיר 48-50",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 81
+    },
+    {
+      "id": "zone-122",
+      "code": "122",
+      "sourceRow": 123,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "33, 54-58, 62 (הזמיר)",
+      "streetNames": [],
+      "households": 84
+    },
+    {
+      "id": "zone-123",
+      "code": "123",
+      "sourceRow": 124,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "הזמיר 68",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 78
+    },
+    {
+      "id": "zone-124",
+      "code": "124",
+      "sourceRow": 125,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 19,
+      "streetsText": "הזמיר 72, 39",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-125",
+      "code": "125",
+      "sourceRow": 126,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 20,
+      "streetsText": "הזמיר 76-78",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 36
+    },
+    {
+      "id": "zone-126",
+      "code": "126",
+      "sourceRow": 127,
+      "page": 9,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 21,
+      "streetsText": "הזמיר 41",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 52
+    },
+    {
+      "id": "zone-127",
+      "code": "127",
+      "sourceRow": 128,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 22,
+      "streetsText": "הזמיר 84",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 86
+    },
+    {
+      "id": "zone-128",
+      "code": "128",
+      "sourceRow": 129,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 23,
+      "streetsText": "הזמיר 88",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 90
+    },
+    {
+      "id": "zone-129",
+      "code": "129",
+      "sourceRow": 130,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 24,
+      "streetsText": "נחליאלי 4-6",
+      "streetNames": [
+        "נחליאלי"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-130",
+      "code": "130",
+      "sourceRow": 131,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 25,
+      "streetsText": "נחליאלי 10, 9-11, 12",
+      "streetNames": [
+        "נחליאלי"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-131",
+      "code": "131",
+      "sourceRow": 132,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 26,
+      "streetsText": "הזמיר 55-59",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 84
+    },
+    {
+      "id": "zone-132",
+      "code": "132",
+      "sourceRow": 133,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "בלפור 2-8, 15-3, 97-91, 62-66, 99-83, 76",
+      "streetNames": [
+        "בלפור"
+      ],
+      "households": 60
+    },
+    {
+      "id": "zone-133",
+      "code": "133",
+      "sourceRow": 134,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "רותם 40; איריס 73, 69-61, 40-42; סחלב 4-2, 6-12, 11-1; הרצל 149-145",
+      "streetNames": [
+        "רותם",
+        "איריס",
+        "סחלב",
+        "הרצל"
+      ],
+      "households": 69
+    },
+    {
+      "id": "zone-134",
+      "code": "134",
+      "sourceRow": 135,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 27,
+      "streetsText": "הזמיר 80",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-135",
+      "code": "135",
+      "sourceRow": 136,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 28,
+      "streetsText": "הזמיר 45-47",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-136",
+      "code": "136",
+      "sourceRow": 137,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 29,
+      "streetsText": "הזמיר 90; נחליאלי 3",
+      "streetNames": [
+        "הזמיר",
+        "נחליאלי"
+      ],
+      "households": 74
+    },
+    {
+      "id": "zone-137",
+      "code": "137",
+      "sourceRow": 138,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 30,
+      "streetsText": "נחליאלי 5-7, 8",
+      "streetNames": [
+        "נחליאלי"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-138",
+      "code": "138",
+      "sourceRow": 139,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 31,
+      "streetsText": "הזמיר 92, 49-53",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 82
+    },
+    {
+      "id": "zone-139",
+      "code": "139",
+      "sourceRow": 140,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה יצחק רבין",
+      "neighborhoodZoneNumber": 32,
+      "streetsText": "הזמיר 61-63",
+      "streetNames": [
+        "הזמיר"
+      ],
+      "households": 49
+    },
+    {
+      "id": "zone-140",
+      "code": "140",
+      "sourceRow": 141,
+      "page": 10,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "בלפור 78; 60-58, 85-89; 14-12, 16-20, 11-3, 10-4, 21-15, 32-38",
+      "streetNames": [
+        "בלפור"
+      ],
+      "households": 40
+    },
+    {
+      "id": "zone-141",
+      "code": "141",
+      "sourceRow": 142,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "ליאו בק 17, 8, 18; מרגנית 1-3, 6-2; גרניום 20-12, 6-2, 2-10, 3, 8, 12-14, 9-5, 1-3, 4-8, 1",
+      "streetNames": [
+        "ליאו בק",
+        "מרגנית",
+        "גרניום"
+      ],
+      "households": 57
+    },
+    {
+      "id": "zone-142",
+      "code": "142",
+      "sourceRow": 143,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "לוטוס 1-81; הטופח 16-8, 3, 7-11; 27-59, 18-12",
+      "streetNames": [
+        "לוטוס",
+        "הטופח"
+      ],
+      "households": 43
+    },
+    {
+      "id": "zone-143",
+      "code": "143",
+      "sourceRow": 144,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "28, 19-23, 17-15, 32, 38-46, 31-27; לוטוס 111; סחלב 25; לוטוס 109-107",
+      "streetNames": [
+        "לוטוס",
+        "סחלב"
+      ],
+      "households": 32
+    },
+    {
+      "id": "zone-144",
+      "code": "144",
+      "sourceRow": 145,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "הסיגלית 3-23",
+      "streetNames": [
+        "הסיגלית"
+      ],
+      "households": 21
+    },
+    {
+      "id": "zone-145",
+      "code": "145",
+      "sourceRow": 146,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "נר הלילה 7, 8-2; איריס 16-14, 23-25, 21-19, 10-12; התות 2-6, 5-1; 113-117, 111, 112-114",
+      "streetNames": [
+        "נר הלילה",
+        "איריס",
+        "התות"
+      ],
+      "households": 51
+    },
+    {
+      "id": "zone-146",
+      "code": "146",
+      "sourceRow": 147,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "וייצמן 132-126, 123, 124; רותם 27-23, 75-79, 44; חרצית 5-3, 4; איריס 46, 81, 48, 54-50, 56, 83; בלפור 81-79",
+      "streetNames": [
+        "וייצמן",
+        "רותם",
+        "חרצית",
+        "איריס",
+        "בלפור"
+      ],
+      "households": 66
+    },
+    {
+      "id": "zone-147",
+      "code": "147",
+      "sourceRow": 148,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "נופר 4-2, 11-15, 9-1; 2, 1, 6-8; גרניום 2",
+      "streetNames": [
+        "נופר",
+        "גרניום"
+      ],
+      "households": 18
+    },
+    {
+      "id": "zone-148",
+      "code": "148",
+      "sourceRow": 149,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "הצבר 13-5; הרצל 135, 143-137, 122-124; שביל המרווה 8-14, 9-1; ליאובק 6, 10-14, 15",
+      "streetNames": [
+        "הצבר",
+        "הרצל",
+        "שביל המרווה",
+        "ליאובק"
+      ],
+      "households": 53
+    },
+    {
+      "id": "zone-149",
+      "code": "149",
+      "sourceRow": 150,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "גרניום 11-13; סיתוונית 5, 10-12, 8-2; 31-25, 73-79, 90-88, 92-114, 97-93",
+      "streetNames": [
+        "גרניום",
+        "סיתוונית"
+      ],
+      "households": 74
+    },
+    {
+      "id": "zone-150",
+      "code": "150",
+      "sourceRow": 151,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "נופר 10-6, 23-21, 25; סחלב 13, 16-20, 14; איריס 59-45, 34-38; סחלב 24-26",
+      "streetNames": [
+        "נופר",
+        "סחלב",
+        "איריס"
+      ],
+      "households": 31
+    },
+    {
+      "id": "zone-151",
+      "code": "151",
+      "sourceRow": 152,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "לוטוס 105; הגומא 6-4; 101-99, 116; האדמונית 52-30; אירית 4; האדמונית 31-35, 39-47; הסיגלית 6-28, 22-2, 1",
+      "streetNames": [
+        "לוטוס",
+        "הגומא",
+        "האדמונית",
+        "אירית",
+        "הסיגלית"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-152",
+      "code": "152",
+      "sourceRow": 153,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "איריס 28-32, 43-37, 26; הצלף 1-3, 6-2; איריס 24-22, 31-35; הניסנית 1-7, 8-2, 20, 29-27, 18; נר הלילה 1-5",
+      "streetNames": [
+        "איריס",
+        "הצלף",
+        "הניסנית",
+        "נר הלילה"
+      ],
+      "households": 66
+    },
+    {
+      "id": "zone-153",
+      "code": "153",
+      "sourceRow": 154,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "איריס 17; בלפור 116-122, 110, 109, 108-96, 101-107; דבורנית 7-11, 5-1, 2-8, 14-12",
+      "streetNames": [
+        "איריס",
+        "בלפור",
+        "דבורנית"
+      ],
+      "households": 53
+    },
+    {
+      "id": "zone-154",
+      "code": "154",
+      "sourceRow": 155,
+      "page": 11,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "בלפור 94",
+      "streetNames": [
+        "בלפור"
+      ],
+      "households": 10
+    },
+    {
+      "id": "zone-155",
+      "code": "155",
+      "sourceRow": 156,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "אחד העם 2; ישורון 4-6; אחד העם 3-7, 6-8, 9-19",
+      "streetNames": [
+        "אחד העם",
+        "ישורון"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-156",
+      "code": "156",
+      "sourceRow": 157,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "אחד העם 18; הנרייטה סאלד 7, 12; אחד העם 14-10, 4; הרצל 70-72, 68-66, 77",
+      "streetNames": [
+        "אחד העם",
+        "הנרייטה סאלד",
+        "הרצל"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-157",
+      "code": "157",
+      "sourceRow": 158,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "הרצל 76-82, 93",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-158",
+      "code": "158",
+      "sourceRow": 159,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "קרן היסוד 15-1, 2-8",
+      "streetNames": [
+        "קרן היסוד"
+      ],
+      "households": 70
+    },
+    {
+      "id": "zone-159",
+      "code": "159",
+      "sourceRow": 160,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "לוחמי הגטאות 5; שדרות הגעתון 15-17; הרצל 73",
+      "streetNames": [
+        "לוחמי הגטאות",
+        "שדרות הגעתון",
+        "הרצל"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-160",
+      "code": "160",
+      "sourceRow": 161,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "שדרות הגעתון 29-37; וייצמן 63-65",
+      "streetNames": [
+        "שדרות הגעתון",
+        "וייצמן"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-161",
+      "code": "161",
+      "sourceRow": 162,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "שדרות הגעתון 45; דוד רמז 1-7, 6-2; בלפור 1-9, 10-6",
+      "streetNames": [
+        "שדרות הגעתון",
+        "דוד רמז",
+        "בלפור"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-162",
+      "code": "162",
+      "sourceRow": 163,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "נווה מנחם בגין",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "הרצל 128",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 16
+    },
+    {
+      "id": "zone-163",
+      "code": "163",
+      "sourceRow": 164,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "אחד העם 21-39, 28-24, 20",
+      "streetNames": [
+        "אחד העם"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-164",
+      "code": "164",
+      "sourceRow": 165,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "הרצל 79-85, 74",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 81
+    },
+    {
+      "id": "zone-165",
+      "code": "165",
+      "sourceRow": 166,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "הרצל 91-87; קרן היסוד 0-20, 23-17",
+      "streetNames": [
+        "הרצל",
+        "קרן היסוד"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-166",
+      "code": "166",
+      "sourceRow": 167,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "לוחמי הגטאות 14-12, 16-24, 23, 13-7",
+      "streetNames": [
+        "לוחמי הגטאות"
+      ],
+      "households": 82
+    },
+    {
+      "id": "zone-167",
+      "code": "167",
+      "sourceRow": 168,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "הרצל 75; שדרות הגעתון 19-27",
+      "streetNames": [
+        "הרצל",
+        "שדרות הגעתון"
+      ],
+      "households": 81
+    },
+    {
+      "id": "zone-168",
+      "code": "168",
+      "sourceRow": 169,
+      "page": 12,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "ויצמן 67, 68-66; שדרות הגעתון 39-43",
+      "streetNames": [
+        "ויצמן",
+        "שדרות הגעתון"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-169",
+      "code": "169",
+      "sourceRow": 170,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "בלפור 26-18; נחום סוקולוב 27, 20; 17-19, 4-2",
+      "streetNames": [
+        "בלפור",
+        "נחום סוקולוב"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-170",
+      "code": "170",
+      "sourceRow": 171,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "בלפור 28, 29-31, 30-46",
+      "streetNames": [
+        "בלפור"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-171",
+      "code": "171",
+      "sourceRow": 172,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "הנרייטה סאלד 21-19; דוד רמז 24-30, 31-29",
+      "streetNames": [
+        "הנרייטה סאלד",
+        "דוד רמז"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-172",
+      "code": "172",
+      "sourceRow": 173,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "הנרייטה סאלד 18, 17; וייצמן 90, 87, 92-96",
+      "streetNames": [
+        "הנרייטה סאלד",
+        "וייצמן"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-173",
+      "code": "173",
+      "sourceRow": 174,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "וייצמן 104-110, 107",
+      "streetNames": [
+        "וייצמן"
+      ],
+      "households": 83
+    },
+    {
+      "id": "zone-174",
+      "code": "174",
+      "sourceRow": 175,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 19,
+      "streetsText": "עגנון 32, 25-21, 27, 36-40, 31-29, 42-44",
+      "streetNames": [
+        "עגנון"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-175",
+      "code": "175",
+      "sourceRow": 176,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 20,
+      "streetsText": "עגנון 33; אחד העם 30-34; שטיינהרט 7-1, 24-26",
+      "streetNames": [
+        "עגנון",
+        "אחד העם",
+        "שטיינהרט"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-176",
+      "code": "176",
+      "sourceRow": 177,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 21,
+      "streetsText": "בלפור 4, 12-14, 11-15, 16, 17-25",
+      "streetNames": [
+        "בלפור"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-177",
+      "code": "177",
+      "sourceRow": 178,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 22,
+      "streetsText": "השיקמה 2-6, 5-1; נחום סוקולוב 6-8, 23-21, 25-27, 12-10; הנרייטה סאלד 24-26, 27-23; נחום סוקולוב 14-16, 31-29; הנרייטה סאלד 22",
+      "streetNames": [
+        "השיקמה",
+        "נחום סוקולוב",
+        "הנרייטה סאלד"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-178",
+      "code": "178",
+      "sourceRow": 179,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 23,
+      "streetsText": "בלפור 45-33",
+      "streetNames": [
+        "בלפור"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-179",
+      "code": "179",
+      "sourceRow": 180,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 24,
+      "streetsText": "דוד רמז 27-25, 22, 18-8, 9-17, 21",
+      "streetNames": [
+        "דוד רמז"
+      ],
+      "households": 85
+    },
+    {
+      "id": "zone-180",
+      "code": "180",
+      "sourceRow": 181,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 25,
+      "streetsText": "וייצמן 91-103",
+      "streetNames": [
+        "וייצמן"
+      ],
+      "households": 67
+    },
+    {
+      "id": "zone-181",
+      "code": "181",
+      "sourceRow": 182,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 26,
+      "streetsText": "וייצמן 105, 102-98, 89; הנרייטה סאלד 15-13; עגנון 28-30",
+      "streetNames": [
+        "וייצמן",
+        "הנרייטה סאלד",
+        "עגנון"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-182",
+      "code": "182",
+      "sourceRow": 183,
+      "page": 13,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 27,
+      "streetsText": "עגנון 46-52, 37-35",
+      "streetNames": [
+        "עגנון"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-183",
+      "code": "183",
+      "sourceRow": 184,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 28,
+      "streetsText": "שדרות ורה וייצמן 2-8, 9-7, 3-1; 15, 16-22, 13, 14",
+      "streetNames": [
+        "שדרות ורה וייצמן"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-184",
+      "code": "184",
+      "sourceRow": 185,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 29,
+      "streetsText": "הרצל 115-117; קפלן 12",
+      "streetNames": [
+        "הרצל",
+        "קפלן"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-185",
+      "code": "185",
+      "sourceRow": 186,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 30,
+      "streetsText": "הרצל 125-121; דרך שלמה רילף 8-2; קפלן 8-2, 5; 5-9",
+      "streetNames": [
+        "הרצל",
+        "דרך שלמה רילף",
+        "קפלן"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-186",
+      "code": "186",
+      "sourceRow": 187,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 31,
+      "streetsText": "שדרות קיי 11; המגינים 10-12, 8-2",
+      "streetNames": [
+        "שדרות קיי",
+        "המגינים"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-187",
+      "code": "187",
+      "sourceRow": 188,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 32,
+      "streetsText": "קפלן 25",
+      "streetNames": [
+        "קפלן"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-188",
+      "code": "188",
+      "sourceRow": 189,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 33,
+      "streetsText": "וייצמן 31-27, 13-117; הסייפן 7, 6; חרצית 2; הסייפן 4-2",
+      "streetNames": [
+        "וייצמן",
+        "הסייפן",
+        "חרצית"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-189",
+      "code": "189",
+      "sourceRow": 190,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 34,
+      "streetsText": "בלפור 73-71; נחום סוקולוב 55; קפלן 46, 37; בלפור 62-52, 48, 47-49, 55-59; קפלן 44-42, 35, 40",
+      "streetNames": [
+        "בלפור",
+        "נחום סוקולוב",
+        "קפלן"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-190",
+      "code": "190",
+      "sourceRow": 191,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 35,
+      "streetsText": "קפלן 28, 21; שדרות קיי 1-9, 12-4; קפלן 19-17",
+      "streetNames": [
+        "קפלן",
+        "שדרות קיי"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-191",
+      "code": "191",
+      "sourceRow": 192,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 36,
+      "streetsText": "הרצל 108-106",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 23
+    },
+    {
+      "id": "zone-192",
+      "code": "192",
+      "sourceRow": 193,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 37,
+      "streetsText": "הרצל 110-118, 133-127; 10, 9-11",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 83
+    },
+    {
+      "id": "zone-193",
+      "code": "193",
+      "sourceRow": 194,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 38,
+      "streetsText": "ליאו בק 38-64; צבעוני 15-11, 6-10; ליאו בק 2; שביל המרווה 6-2; צבעוני 9-1, 4-2; הצבר 1-3; הרצל 120; שדרות ורה וייצמן 10",
+      "streetNames": [
+        "ליאו בק",
+        "צבעוני",
+        "שביל המרווה",
+        "הצבר",
+        "הרצל",
+        "שדרות ורה וייצמן"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-194",
+      "code": "194",
+      "sourceRow": 195,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 39,
+      "streetsText": "קפלן 23",
+      "streetNames": [
+        "קפלן"
+      ],
+      "households": 16
+    },
+    {
+      "id": "zone-195",
+      "code": "195",
+      "sourceRow": 196,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 40,
+      "streetsText": "וייצמן 32-30, 34-36",
+      "streetNames": [
+        "וייצמן"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-196",
+      "code": "196",
+      "sourceRow": 197,
+      "page": 14,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 41,
+      "streetsText": "נחום סוקולוב 61-59, 40-44, 38; בלפור 69-63, 66-64, 68; קפלן 39-41, 52, 56; נחום סוקולוב 36-34, 53; השיטה 1-3",
+      "streetNames": [
+        "נחום סוקולוב",
+        "בלפור",
+        "קפלן",
+        "השיטה"
+      ],
+      "households": 86
+    },
+    {
+      "id": "zone-197",
+      "code": "197",
+      "sourceRow": 198,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 42,
+      "streetsText": "קרן היסוד 42-36, 43-45; 107, 98-100",
+      "streetNames": [
+        "קרן היסוד"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-198",
+      "code": "198",
+      "sourceRow": 199,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 43,
+      "streetsText": "אחד העם 45-47",
+      "streetNames": [
+        "אחד העם"
+      ],
+      "households": 19
+    },
+    {
+      "id": "zone-199",
+      "code": "199",
+      "sourceRow": 200,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "הגולן 4-6; לוי אשכול 47-33",
+      "streetNames": [
+        "הגולן",
+        "לוי אשכול"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-200",
+      "code": "200",
+      "sourceRow": 201,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "לוי אשכול 24-30, 22-18, 17",
+      "streetNames": [
+        "לוי אשכול"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-201",
+      "code": "201",
+      "sourceRow": 202,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "לוי אשכול 7-1, 2-6",
+      "streetNames": [
+        "לוי אשכול"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-202",
+      "code": "202",
+      "sourceRow": 203,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "שפרינצק 21, 15",
+      "streetNames": [
+        "שפרינצק"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-203",
+      "code": "203",
+      "sourceRow": 204,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "הארנון 1-17, 16-2, 9-7, 6; הקישון 1-15, 16-18, 14-2, 41; הירדן 7, 6, 4",
+      "streetNames": [
+        "הארנון",
+        "הקישון",
+        "הירדן"
+      ],
+      "households": 40
+    },
+    {
+      "id": "zone-204",
+      "code": "204",
+      "sourceRow": 205,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 44,
+      "streetsText": "קרן היסוד 33-27; הנרייטה סאלד 3-1, 4; קרן היסוד 25; הנרייטה סאלד 2; לוחמי הגטאות 30, 34, 35-29, 37-41, 45, 49-57; קפלן 3-1",
+      "streetNames": [
+        "קרן היסוד",
+        "הנרייטה סאלד",
+        "לוחמי הגטאות",
+        "קפלן"
+      ],
+      "households": 64
+    },
+    {
+      "id": "zone-205",
+      "code": "205",
+      "sourceRow": 206,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 45,
+      "streetsText": "הרצל 102-104, 111-109; אחד העם 41-43",
+      "streetNames": [
+        "הרצל",
+        "אחד העם"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-206",
+      "code": "206",
+      "sourceRow": 207,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "עיר דרום",
+      "neighborhoodZoneNumber": 46,
+      "streetsText": "הרצל 95, 84",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 38
+    },
+    {
+      "id": "zone-207",
+      "code": "207",
+      "sourceRow": 208,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "לוי אשכול 31-23",
+      "streetNames": [
+        "לוי אשכול"
+      ],
+      "households": 72
+    },
+    {
+      "id": "zone-208",
+      "code": "208",
+      "sourceRow": 209,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "לוי אשכול 19-21, 15, 16-10, 11-13, 9",
+      "streetNames": [
+        "לוי אשכול"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-209",
+      "code": "209",
+      "sourceRow": 210,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "לוי אשכול 8; שפרינצק 17-19",
+      "streetNames": [
+        "לוי אשכול",
+        "שפרינצק"
+      ],
+      "households": 68
+    },
+    {
+      "id": "zone-210",
+      "code": "210",
+      "sourceRow": 211,
+      "page": 15,
+      "city": "נהריה",
+      "neighborhood": "קרית בן גוריון",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "שפרינצק 13-3",
+      "streetNames": [
+        "שפרינצק"
+      ],
+      "households": 85
+    },
+    {
+      "id": "zone-211",
+      "code": "211",
+      "sourceRow": 212,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "השקד 7, 6-8",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 90
+    },
+    {
+      "id": "zone-212",
+      "code": "212",
+      "sourceRow": 213,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "השקד 10-12",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 84
+    },
+    {
+      "id": "zone-213",
+      "code": "213",
+      "sourceRow": 214,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "השקד 21, 18-20",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 33
+    },
+    {
+      "id": "zone-214",
+      "code": "214",
+      "sourceRow": 215,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "השקד 25-29",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 65
+    },
+    {
+      "id": "zone-215",
+      "code": "215",
+      "sourceRow": 216,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "השקד 35, 28",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 41
+    },
+    {
+      "id": "zone-216",
+      "code": "216",
+      "sourceRow": 217,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "השקד 32-34",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-217",
+      "code": "217",
+      "sourceRow": 218,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "שדרות זלמן שז\"ר 57",
+      "streetNames": [
+        "שדרות זלמן שז\"ר"
+      ],
+      "households": 48
+    },
+    {
+      "id": "zone-218",
+      "code": "218",
+      "sourceRow": 219,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "הירקון 9-7, 14-20; הארנון 19-27, 20-18; הירקון 12-4; 2-4, 1-5",
+      "streetNames": [
+        "הירקון",
+        "הארנון"
+      ],
+      "households": 83
+    },
+    {
+      "id": "zone-219",
+      "code": "219",
+      "sourceRow": 220,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "השקד 9-13",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-220",
+      "code": "220",
+      "sourceRow": 221,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "השקד 15-17, 14-16, 19",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-221",
+      "code": "221",
+      "sourceRow": 222,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "השקד 23",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-222",
+      "code": "222",
+      "sourceRow": 223,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "השקד 31-33",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 86
+    },
+    {
+      "id": "zone-223",
+      "code": "223",
+      "sourceRow": 224,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "השקד 26, 30",
+      "streetNames": [
+        "השקד"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-224",
+      "code": "224",
+      "sourceRow": 225,
+      "page": 16,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "שדרות זלמן שז\"ר 63-59",
+      "streetNames": [
+        "שדרות זלמן שז\"ר"
+      ],
+      "households": 83
+    },
+    {
+      "id": "zone-225",
+      "code": "225",
+      "sourceRow": 226,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "שדרות זלמן שז\"ר 33-31",
+      "streetNames": [
+        "שדרות זלמן שז\"ר"
+      ],
+      "households": 99
+    },
+    {
+      "id": "zone-226",
+      "code": "226",
+      "sourceRow": 227,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "שדרות זלמן שז\"ר 13",
+      "streetNames": [
+        "שדרות זלמן שז\"ר"
+      ],
+      "households": 102
+    },
+    {
+      "id": "zone-227",
+      "code": "227",
+      "sourceRow": 228,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "העלייה 42; ז'בוטינסקי 55-53, 57-65, 66-54, 51",
+      "streetNames": [
+        "העלייה",
+        "ז'בוטינסקי"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-228",
+      "code": "228",
+      "sourceRow": 229,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "סילבר 26, 22, 21-25, 28; מקס שטיינמץ 18, 19",
+      "streetNames": [
+        "סילבר",
+        "מקס שטיינמץ"
+      ],
+      "households": 81
+    },
+    {
+      "id": "zone-229",
+      "code": "229",
+      "sourceRow": 230,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "וייצמן 23, 22; מקס נורדאו 2-4, 1-3, 10-8",
+      "streetNames": [
+        "וייצמן",
+        "מקס נורדאו"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-230",
+      "code": "230",
+      "sourceRow": 231,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "וייצמן 32-34, 35-31, 30-26",
+      "streetNames": [
+        "וייצמן"
+      ],
+      "households": 90
+    },
+    {
+      "id": "zone-231",
+      "code": "231",
+      "sourceRow": 232,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "יוסף 24, 20, 19-3; המייסדים 28, 13, 30",
+      "streetNames": [
+        "יוסף",
+        "המייסדים"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-232",
+      "code": "232",
+      "sourceRow": 233,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "שדרות זלמן שז\"ר 45",
+      "streetNames": [
+        "שדרות זלמן שז\"ר"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-233",
+      "code": "233",
+      "sourceRow": 234,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עין שרה",
+      "neighborhoodZoneNumber": 19,
+      "streetsText": "שדרות זלמן שז\"ר 21",
+      "streetNames": [
+        "שדרות זלמן שז\"ר"
+      ],
+      "households": 80
+    },
+    {
+      "id": "zone-234",
+      "code": "234",
+      "sourceRow": 235,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "אדמית 1; העלייה 50-48, 44, 45-51; אדמית 3-5; המעפילים 52-48; העלייה 43, 40",
+      "streetNames": [
+        "אדמית",
+        "העלייה",
+        "המעפילים"
+      ],
+      "households": 90
+    },
+    {
+      "id": "zone-235",
+      "code": "235",
+      "sourceRow": 236,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 7,
+      "streetsText": "ז'בוטינסקי 49-45, 48-52",
+      "streetNames": [
+        "ז'בוטינסקי"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-236",
+      "code": "236",
+      "sourceRow": 237,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 8,
+      "streetsText": "מקס שטיינמץ 17-15, 20, 21-19",
+      "streetNames": [
+        "מקס שטיינמץ"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-237",
+      "code": "237",
+      "sourceRow": 238,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 9,
+      "streetsText": "מקס נורדאו 6, 12-14, 5, 16-26, 11-7",
+      "streetNames": [
+        "מקס נורדאו"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-238",
+      "code": "238",
+      "sourceRow": 239,
+      "page": 17,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 10,
+      "streetsText": "וייצמן 27-29, 25, 24",
+      "streetNames": [
+        "וייצמן"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-239",
+      "code": "239",
+      "sourceRow": 240,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 11,
+      "streetsText": "סוסקין 8, 9-1; המייסדים 36-40",
+      "streetNames": [
+        "סוסקין",
+        "המייסדים"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-240",
+      "code": "240",
+      "sourceRow": 241,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 12,
+      "streetsText": "המייסדים 21, 42; וייצמן 38, 39-37, 36; פינסקר 20, 11; המייסדים 23-29; ז'בוטינסקי 18",
+      "streetNames": [
+        "המייסדים",
+        "וייצמן",
+        "פינסקר",
+        "ז'בוטינסקי"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-241",
+      "code": "241",
+      "sourceRow": 242,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 13,
+      "streetsText": "ז'בוטינסקי 10-4, 5-7; דוד אלעזר 1, 2; העלייה 6",
+      "streetNames": [
+        "ז'בוטינסקי",
+        "דוד אלעזר",
+        "העלייה"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-242",
+      "code": "242",
+      "sourceRow": 243,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 14,
+      "streetsText": "ז'בוטינסקי 2; פינסקר 2",
+      "streetNames": [
+        "ז'בוטינסקי",
+        "פינסקר"
+      ],
+      "households": 32
+    },
+    {
+      "id": "zone-243",
+      "code": "243",
+      "sourceRow": 244,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 15,
+      "streetsText": "פינסקר 61, 7-5; וייצמן 50-54",
+      "streetNames": [
+        "פינסקר",
+        "וייצמן"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-244",
+      "code": "244",
+      "sourceRow": 245,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 16,
+      "streetsText": "וייצמן 59, 60-56, 62, 61; שדרות הגעתון 36-30",
+      "streetNames": [
+        "וייצמן",
+        "שדרות הגעתון"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-245",
+      "code": "245",
+      "sourceRow": 246,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 17,
+      "streetsText": "שמעון רייך 22-4",
+      "streetNames": [
+        "שמעון רייך"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-246",
+      "code": "246",
+      "sourceRow": 247,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 18,
+      "streetsText": "המייסדים 32-34, 17-15; סוסקין 2-6; וייצמן 41, 40-48, 49-43",
+      "streetNames": [
+        "המייסדים",
+        "סוסקין",
+        "וייצמן"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-247",
+      "code": "247",
+      "sourceRow": 248,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 19,
+      "streetsText": "ז'בוטינסקי 19; המייסדים 48-50, 31; ז'בוטינסקי 17-13, 14-16, 11-9, 12",
+      "streetNames": [
+        "ז'בוטינסקי",
+        "המייסדים"
+      ],
+      "households": 88
+    },
+    {
+      "id": "zone-248",
+      "code": "248",
+      "sourceRow": 249,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 20,
+      "streetsText": "העלייה 8-10, 17-19, 15-9; דוד אלעזר 4; העלייה 7-1; ז'בוטינסקי 3-1",
+      "streetNames": [
+        "העלייה",
+        "דוד אלעזר",
+        "ז'בוטינסקי"
+      ],
+      "households": 67
+    },
+    {
+      "id": "zone-249",
+      "code": "249",
+      "sourceRow": 250,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 21,
+      "streetsText": "פינסקר 4",
+      "streetNames": [
+        "פינסקר"
+      ],
+      "households": 90
+    },
+    {
+      "id": "zone-250",
+      "code": "250",
+      "sourceRow": 251,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 22,
+      "streetsText": "וייצמן 53-51, 55-57",
+      "streetNames": [
+        "וייצמן"
+      ],
+      "households": 239
+    },
+    {
+      "id": "zone-251",
+      "code": "251",
+      "sourceRow": 252,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 23,
+      "streetsText": "שדרות הגעתון 28",
+      "streetNames": [
+        "שדרות הגעתון"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-252",
+      "code": "252",
+      "sourceRow": 253,
+      "page": 18,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 24,
+      "streetsText": "שמעון רייך 24",
+      "streetNames": [
+        "שמעון רייך"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-253",
+      "code": "253",
+      "sourceRow": 254,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 25,
+      "streetsText": "סילבר 2; ויצמן 2; 4-8 (חלק קטוע בסריקה)",
+      "streetNames": [
+        "סילבר",
+        "ויצמן"
+      ],
+      "households": 91
+    },
+    {
+      "id": "zone-254",
+      "code": "254",
+      "sourceRow": 255,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 26,
+      "streetsText": "הרצל (חלק קטוע בסריקה)",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-255",
+      "code": "255",
+      "sourceRow": 256,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 27,
+      "streetsText": "העלייה 36; המעפילים 44-40",
+      "streetNames": [
+        "העלייה",
+        "המעפילים"
+      ],
+      "households": 29
+    },
+    {
+      "id": "zone-256",
+      "code": "256",
+      "sourceRow": 257,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 28,
+      "streetsText": "ז'בוטינסקי 32-30, 29, 28-20, 21-27; וייצמן 8-16, 17-11",
+      "streetNames": [
+        "ז'בוטינסקי",
+        "וייצמן"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-257",
+      "code": "257",
+      "sourceRow": 258,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 29,
+      "streetsText": "יצחק גרינבוים 12-16, 13-15; וייצמן 5-3",
+      "streetNames": [
+        "יצחק גרינבוים",
+        "וייצמן"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-258",
+      "code": "258",
+      "sourceRow": 259,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 30,
+      "streetsText": "שמעון רייך 2, 3-15",
+      "streetNames": [
+        "שמעון רייך"
+      ],
+      "households": 94
+    },
+    {
+      "id": "zone-259",
+      "code": "259",
+      "sourceRow": 260,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 31,
+      "streetsText": "המעפילים 26-30, 34-38; העלייה 37-41, 34-32; מקס שטיינמץ 23, 22, 20",
+      "streetNames": [
+        "המעפילים",
+        "העלייה",
+        "מקס שטיינמץ"
+      ],
+      "households": 84
+    },
+    {
+      "id": "zone-260",
+      "code": "260",
+      "sourceRow": 261,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 32,
+      "streetsText": "ז'בוטינסקי 44-34, 33-39, 43, 46",
+      "streetNames": [
+        "ז'בוטינסקי"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-261",
+      "code": "261",
+      "sourceRow": 262,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 33,
+      "streetsText": "העלייה 22-12, 21-27; ז'בוטינסקי 31",
+      "streetNames": [
+        "העלייה",
+        "ז'בוטינסקי"
+      ],
+      "households": 86
+    },
+    {
+      "id": "zone-262",
+      "code": "262",
+      "sourceRow": 263,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 34,
+      "streetsText": "המייסדים 44",
+      "streetNames": [
+        "המייסדים"
+      ],
+      "households": 85
+    },
+    {
+      "id": "zone-263",
+      "code": "263",
+      "sourceRow": 264,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 35,
+      "streetsText": "מקס שטיינמץ 9, 5, 6-8; יצחק גרינבוים 3, 7-9, 8, 4; מקס שטיינמץ 11",
+      "streetNames": [
+        "מקס שטיינמץ",
+        "יצחק גרינבוים"
+      ],
+      "households": 89
+    },
+    {
+      "id": "zone-264",
+      "code": "264",
+      "sourceRow": 265,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 36,
+      "streetsText": "וייצמן 7, 10-14; יצחק גרינבוים 11, 10",
+      "streetNames": [
+        "וייצמן",
+        "יצחק גרינבוים"
+      ],
+      "households": 10
+    },
+    {
+      "id": "zone-265",
+      "code": "265",
+      "sourceRow": 266,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 37,
+      "streetsText": "(שורה לא ברורה בעמוד 19)",
+      "streetNames": [],
+      "households": 95
+    },
+    {
+      "id": "zone-266",
+      "code": "266",
+      "sourceRow": 267,
+      "page": 19,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 38,
+      "streetsText": "(שורה לא ברורה בעמוד 19)",
+      "streetNames": [],
+      "households": 99
+    },
+    {
+      "id": "zone-267",
+      "code": "267",
+      "sourceRow": 268,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 39,
+      "streetsText": "סילבר 16-2; וייצמן 2",
+      "streetNames": [
+        "סילבר",
+        "וייצמן"
+      ],
+      "households": 77
+    },
+    {
+      "id": "zone-268",
+      "code": "268",
+      "sourceRow": 269,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 40,
+      "streetsText": "הרצל 1-9, 10",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 93
+    },
+    {
+      "id": "zone-269",
+      "code": "269",
+      "sourceRow": 270,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 41,
+      "streetsText": "הרצל 19, 16-24, 27",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 96
+    },
+    {
+      "id": "zone-270",
+      "code": "270",
+      "sourceRow": 271,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 42,
+      "streetsText": "הרצל 26; יוסף לוי 14-10",
+      "streetNames": [
+        "הרצל",
+        "יוסף לוי"
+      ],
+      "households": 34
+    },
+    {
+      "id": "zone-271",
+      "code": "271",
+      "sourceRow": 272,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "שמעון פרס",
+      "neighborhoodZoneNumber": 1,
+      "streetsText": "וולפסון 5, 6-16; המייסדים 7; וולפסון 3-25, 29; 19-5",
+      "streetNames": [
+        "וולפסון",
+        "המייסדים"
+      ],
+      "households": 97
+    },
+    {
+      "id": "zone-272",
+      "code": "272",
+      "sourceRow": 273,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "שמעון פרס",
+      "neighborhoodZoneNumber": 2,
+      "streetsText": "המייסדים 20-22, 11; הרצל 53-63, 60-58",
+      "streetNames": [
+        "המייסדים",
+        "הרצל"
+      ],
+      "households": 95
+    },
+    {
+      "id": "zone-273",
+      "code": "273",
+      "sourceRow": 274,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "שמעון פרס",
+      "neighborhoodZoneNumber": 3,
+      "streetsText": "48-46, 51-33, 30",
+      "streetNames": [],
+      "households": 95
+    },
+    {
+      "id": "zone-274",
+      "code": "274",
+      "sourceRow": 275,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 43,
+      "streetsText": "וייצמן 4-8; סילבר 1-19, 20-18",
+      "streetNames": [
+        "וייצמן",
+        "סילבר"
+      ],
+      "households": 98
+    },
+    {
+      "id": "zone-275",
+      "code": "275",
+      "sourceRow": 276,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 44,
+      "streetsText": "וייצמן 1; חניתה 1; הרצל 2-4",
+      "streetNames": [
+        "וייצמן",
+        "חניתה",
+        "הרצל"
+      ],
+      "households": 55
+    },
+    {
+      "id": "zone-276",
+      "code": "276",
+      "sourceRow": 277,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 45,
+      "streetsText": "8-6, 11-13, 14-12, 15-17",
+      "streetNames": [],
+      "households": 97
+    },
+    {
+      "id": "zone-277",
+      "code": "277",
+      "sourceRow": 278,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "עיר צפון",
+      "neighborhoodZoneNumber": 46,
+      "streetsText": "הרצל 25-21",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 47
+    },
+    {
+      "id": "zone-278",
+      "code": "278",
+      "sourceRow": 279,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "שמעון פרס",
+      "neighborhoodZoneNumber": 4,
+      "streetsText": "בר יהודה 1-5, 8-4; המייסדים 3, 6-16; וולפסון 21",
+      "streetNames": [
+        "בר יהודה",
+        "המייסדים",
+        "וולפסון"
+      ],
+      "households": 92
+    },
+    {
+      "id": "zone-279",
+      "code": "279",
+      "sourceRow": 280,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "שמעון פרס",
+      "neighborhoodZoneNumber": 5,
+      "streetsText": "וולפסון 1-43, 42-28",
+      "streetNames": [
+        "וולפסון"
+      ],
+      "households": 87
+    },
+    {
+      "id": "zone-280",
+      "code": "280",
+      "sourceRow": 281,
+      "page": 20,
+      "city": "נהריה",
+      "neighborhood": "שמעון פרס",
+      "neighborhoodZoneNumber": 6,
+      "streetsText": "הרצל 56-50",
+      "streetNames": [
+        "הרצל"
+      ],
+      "households": 99
+    }
+  ]
+}
